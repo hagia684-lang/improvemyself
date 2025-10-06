@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Website học tiếng Anh & tiếng Trung</title>
+  <meta name="description" content="Kho lưu trữ bài học tiếng Anh và tiếng Trung của bạn" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#f7f8fb;--card:#ffffff;--accent:#2563eb;--muted:#6b7280;--radius:12px}
+    *{box-sizing:border-box}body{font-family:Inter,system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial;line-height:1.5;margin:0;background:linear-gradient(180deg,#f7f8fb, #ffffff);color:#0f172a}
+    header{background:var(--accent);color:#fff;padding:16px;position:sticky;top:0;z-index:1000}
+    header nav{max-width:960px;margin:0 auto;display:flex;justify-content:space-between;align-items:center}
+    header a{color:#fff;text-decoration:none;margin-left:20px;font-weight:600}
+    header a:hover{text-decoration:underline}
+
+    .container{max-width:960px;margin:36px auto;padding:28px}
+    h1{font-size:28px;margin-top:0}
+    p.lead{color:var(--muted);margin-top:6px}
+
+    .card{background:var(--card);border-radius:var(--radius);padding:20px;margin-top:20px;box-shadow:0 6px 20px rgba(16,24,40,0.06)}
+    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px}
+
+    .lesson-card{border:1px solid #e6eefc;padding:16px;border-radius:var(--radius);background:#fff;transition:.2s}
+    .lesson-card:hover{box-shadow:0 6px 20px rgba(16,24,40,0.1)}
+    .lesson-card h3{margin-top:0;font-size:18px}
+    .lesson-card p{font-size:14px;color:var(--muted)}
+
+    footer{margin-top:28px;text-align:center;color:var(--muted);font-size:14px;padding:16px}
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <div><strong>Học Ngôn Ngữ</strong></div>
+      <div>
+        <a href="#home">Trang chủ</a>
+        <a href="#english">Tiếng Anh</a>
+        <a href="#chinese">Tiếng Trung</a>
+      </div>
+    </nav>
+  </header>
+
+  <div class="container" id="home">
+    <h1>Chào mừng đến với Website học tập</h1>
+    <p class="lead">Đây là nơi bạn có thể lưu trữ và sắp xếp các bài học tiếng Anh & tiếng Trung của riêng bạn.</p>
+  </div>
+
+  <div class="container" id="english">
+    <h2>📘 Bài học Tiếng Anh</h2>
+    <div class="grid">
+      <div class="lesson-card">
+        <h3>Bài 1: Từ vựng cơ bản</h3>
+        <p>Danh sách từ mới, ví dụ và ghi chú.</p>
+        <a href="lessons/english-1.html">Xem chi tiết</a>
+      </div>
+      <div class="lesson-card">
+        <h3>Bài 2: Thì hiện tại đơn</h3>
+        <p>Ngữ pháp, ví dụ minh họa.</p>
+        <a href="lessons/english-2.html">Xem chi tiết</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="container" id="chinese">
+    <h2>📙 Bài học Tiếng Trung</h2>
+    <div class="grid">
+      <div class="lesson-card">
+        <h3>Bài 1: Chào hỏi cơ bản</h3>
+        <p>你好, 你好吗, 谢谢…</p>
+        <a href="lessons/chinese-1.html">Xem chi tiết</a>
+      </div>
+      <div class="lesson-card">
+        <h3>Bài 2: Số đếm</h3>
+        <p>一, 二, 三, 四…</p>
+        <a href="lessons/chinese-2.html">Xem chi tiết</a>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    © <span id="year"></span> — Website học tiếng Anh & Trung | Tạo bởi bạn
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+
+<!-- ======================= -->
+<!-- MẪU FILE BÀI HỌC CHI TIẾT -->
+<!-- Lưu dưới thư mục lessons/english-1.html -->
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Bài học Tiếng Anh 1</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>body{font-family:Inter, sans-serif;max-width:800px;margin:20px auto;padding:20px;line-height:1.6}</style>
+</head>
+<body>
+  <h1>Tiếng Anh - Bài 1: Từ vựng cơ bản</h1>
+  <h2>Từ vựng</h2>
+  <ul>
+    <li>Apple — Quả táo</li>
+    <li>Book — Cuốn sách</li>
+  </ul>
+  <h2>Câu ví dụ</h2>
+  <p>I have an <strong>apple</strong>. — Tôi có một quả táo.</p>
+  <p>This is a <strong>book</strong>. — Đây là một cuốn sách.</p>
+  <h2>Ghi chú</h2>
+  <p>Bạn có thể ghi chú thêm phần phát âm, mẹo ghi nhớ...</p>
+  <a href="../index.html">← Quay lại trang chính</a>
+</body>
+</html>
+
+<!-- MẪU FILE BÀI HỌC CHI TIẾT -->
+<!-- Lưu dưới thư mục lessons/chinese-1.html -->
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Bài học Tiếng Trung 1</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>body{font-family:Inter, sans-serif;max-width:800px;margin:20px auto;padding:20px;line-height:1.6}</style>
+</head>
+<body>
+  <h1>Tiếng Trung - Bài 1: Chào hỏi cơ bản</h1>
+  <h2>Từ vựng</h2>
+  <ul>
+    <li>你好 (nǐ hǎo) — Xin chào</li>
+    <li>谢谢 (xièxie) — Cảm ơn</li>
+  </ul>
+  <h2>Câu ví dụ</h2>
+  <p>A: 你好！ (Xin chào!)<br>B: 你好！ (Xin chào!)</p>
+  <p>A: 谢谢！ (Cảm ơn!)<br>B: 不客气！ (Không có gì!)</p>
+  <h2>Ghi chú</h2>
+  <p>Thêm cách đọc pinyin, tình huống sử dụng…</p>
+  <a href="../index.html">← Quay lại trang chính</a>
+</body>
+</html>
